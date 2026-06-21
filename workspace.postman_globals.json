@@ -1,0 +1,21 @@
+{
+	"id": "ea440071-697e-4fab-8169-d2a4ecfec788",
+	"values": [
+		{
+			"key": "username",
+			"value": "mor_2314",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "password",
+			"value": "83r5^_",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"name": "Globals",
+	"_postman_variable_scope": "globals",
+	"_postman_exported_at": "2026-06-19T10:17:02.855Z",
+	"_postman_exported_using": "Postman/10.18.12"
+}
